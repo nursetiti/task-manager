@@ -1,0 +1,43 @@
+
+.taskList {
+    display: grid;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.taskItem {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 10px;
+    background-color: #3a3a3a;
+    padding: 10px;
+    align-items: center;
+    border-radius: 5px;
+}
+.taskItem input[type="checkbox"]{
+    appearance:none ;
+    width: 18px;
+    height: 18px;
+    border: 1px solid #a0a0a0;
+    border-radius: 50% !important;
+    cursor: pointer;
+}
+.taskItem input[type="checkbox"]:checked{
+    background-color: #1D9E75;
+    border-color: #1D9E75;
+}
+.taskItem button{
+    background-color: transparent;
+    border: 1px solid #a0a0a0;
+    color: #a0a0a0;
+    padding: 8px 15px;
+    border-radius: 10px;
+}
+
+button{
+    cursor: pointer;
+}
+.completed{
+    text-decoration: line-through;
+    
+}
